@@ -1,0 +1,43 @@
+RAJA SAFA HOUSE — WEBSITE UPDATE NOTES
+
+What was updated:
+- Added one new product card: RAJASTHANI DESIGNER SAFA.
+- Added the three supplied photos as a rotating three-image gallery.
+- Set the displayed product price and cart price to ₹500.
+- Updated canonical URL, Open Graph URL, Store schema URL, sitemap and robots.txt to https://rajasafahouse.com/.
+- Added Product structured data for the new ₹500 product.
+- Added a Google Analytics 4 code slot. It is intentionally inactive until the real Measurement ID is entered.
+
+IMPORTANT — ACTIVATE VISITOR TRACKING:
+1. Open Google Analytics and create/select a GA4 property for rajasafahouse.com.
+2. Add a Web data stream for https://rajasafahouse.com/.
+3. Copy its Measurement ID (it starts with G-).
+4. In index.html, find G-XXXXXXXXXX and replace it with your real ID.
+5. Redeploy the updated site to Netlify.
+6. In Google Analytics, open Reports > Realtime to test visits. Data can take some time to appear.
+
+Google Analytics setup guide:
+https://support.google.com/analytics/answer/14183469
+
+SEO / indexing:
+- The package includes a sitemap and robots.txt for the custom domain.
+- After deploying, add https://rajasafahouse.com/sitemap.xml in Google Search Console.
+- Check that the custom domain is connected to this Netlify site and that HTTPS works.
+- SEO changes do not guarantee a top Google ranking. Google decides indexing and ranking based on many factors, including useful content, site quality, relevance and competition.
+
+Google Search SEO guide:
+https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+
+DEPLOY:
+Upload the contents of this ZIP to the same Netlify site (not the ZIP file as a page).
+Keep the images/ folder alongside index.html, sitemap.xml and robots.txt.
+
+
+SPECIAL RAJA SAFA DISPLAY UPDATE:
+- Product name: SPECIAL RAJA SAFA.
+- The product description does not show a separate price.
+- Only the Buy Now button displays ₹500.
+- All three supplied product photos are embedded directly in index.html.
+- The photos appear as a slideshow and change automatically every 3 seconds.
+- No separate images folder is required for these three photos.
+- Redeploy the ZIP contents to the existing Netlify site.
