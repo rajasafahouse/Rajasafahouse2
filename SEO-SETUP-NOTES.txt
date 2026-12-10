@@ -41,3 +41,6 @@ SPECIAL RAJA SAFA DISPLAY UPDATE:
 - The photos appear as a slideshow and change automatically every 3 seconds.
 - No separate images folder is required for these three photos.
 - Redeploy the ZIP contents to the existing Netlify site.
+
+
+Google site-name metadata: index.html identifies the site as RAJA SAFA HOUSE. Canonical, Open Graph URL, and Store schema URL should all use the live GitHub Pages project URL: https://rajasafahouse.github.io/Rajasafahouse2/. Google chooses the displayed site name; these settings are signals and do not guarantee a particular label.
